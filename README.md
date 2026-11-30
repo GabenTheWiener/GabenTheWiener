@@ -1,6 +1,6 @@
 Hi, I'm Gabriel
 
-👨‍💻 Computer Science & AI Student (B.Sc.) at THI<br/>
+👨‍💻 Energy Systems and Renewable Energies Student (B. Eng.)
 🌱 Currently learning to code and building a solid foundation in software development<br/>
 🔌 Background in electronics, Arduino, CNC machining, and hands-on engineering projects<br/>
 📚 Always curious, always learning<br/>
